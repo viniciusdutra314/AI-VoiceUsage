@@ -3,7 +3,8 @@
 A small Python app for manually monitoring **ChatGPT Voice usage** over a sliding time window.
 
 Track how much time you have spent using ChatGPT Voice in the last 24 hours. Press **Start** to track a session and **Stop** to save it. The total updates automatically as older sessions leave the window.
-
+> [!TIP]
+> Some plans don't have a time limitation, you should read on the docs https://help.openai.com/en/articles/20001274-chatgpt-voice#usage-limits
 ## Download
 
 Download the executable for your operating system and architecture. No installation is needed. The executable is self-contained and can be moved wherever you like.
@@ -46,6 +47,6 @@ home.packages = [
 
 ## Motivation
 
-Shouldn’t the ChatGPT interface provide this information? Yes, it should, but apparently it doesn’t (last checked on November 16, 2026). Until this UX issue is fixed, I’ll use this.
+Shouldn’t the ChatGPT interface provide this information? Yes, it should, but apparently it doesn’t (last checked on December 24, 2026). Until this UX issue is fixed, I’ll use this.
 
 The app keeps things simple: one Python file (~200 lines) and only the standard library. The point is to be **simple, useful, and easy to hack on**.
